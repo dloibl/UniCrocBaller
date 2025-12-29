@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Ballerburg - Einhörner vs Krokodile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header id="game-header">
+            <div class="player-info player-unicorn">
+                <span class="player-icon">🦄</span>
+                <span class="player-name">Einhorn-Reich</span>
+            </div>
+            <div id="wind-display">
+                <span id="wind-arrow">→</span>
+                <span id="wind-value">Wind: 0</span>
+            </div>
+            <div class="player-info player-croc">
+                <span class="player-name">Krokodil-Reich</span>
+                <span class="player-icon">🐊</span>
+            </div>
+        </header>
+
+        <main id="game-area">
+            <canvas id="game-canvas"></canvas>
+            
+            <div id="turn-indicator">
+                <span id="current-player">🦄 Einhorn ist am Zug</span>
+            </div>
+        </main>
+
+        <footer id="controls">
+            <div class="control-group">
+                <label for="cannon-select">Kanone:</label>
+                <select id="cannon-select">
+                    <option value="0">Kanone 1 (oben)</option>
+                    <option value="1">Kanone 2 (unten)</option>
+                </select>
+            </div>
+            
+            <div class="control-group">
+                <label for="angle-slider">Winkel: <span id="angle-value">45</span>°</label>
+                <input type="range" id="angle-slider" min="0" max="90" value="45">
+            </div>
+            
+            <div class="control-group">
+                <label for="power-slider">Pulver: <span id="power-value">50</span>%</label>
+                <input type="range" id="power-slider" min="10" max="100" value="50">
+            </div>
+            
+            <button id="fire-button">🔥 FEUER!</button>
+        </footer>
+
+        <div id="game-over-screen" class="hidden">
+            <div class="game-over-content">
+                <h1 id="winner-text">🦄 Einhörner gewinnen!</h1>
+                <button id="restart-button">Neues Spiel</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
+
